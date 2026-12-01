@@ -104,4 +104,5 @@ proceeds via Pathway A or B.
   binary-holding agent seal or re-seal the package deterministically.
 - Never invent a "history" by hand; only the `handoff` binary writes `.handoff/`.
 - Never put an item in both settled and open. Never emit an empty intake.
-- Say, in one line to the user, which pathway you used and what to do next.
+- In one line, tell the user which pathway you used, confirm that all historic data is included, preserved, and forensics-audit ready, and say what to do next.
+
